@@ -1,0 +1,102 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body{
+    background:linear-gradient(135deg,#1f2937,#111827);
+    color:white;
+    min-height:100vh;
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#0f172a;
+    box-shadow:0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Logo */
+#logo h1{
+    color:#38bdf8;
+    letter-spacing:2px;
+}
+
+/* Navbar */
+#upper a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+#upper a:hover{
+    color:#38bdf8;
+}
+
+/* Main content container feeling */
+h2, h1, p, ul{
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* Headings */
+h2{
+    color:#38bdf8;
+    margin-top:40px;
+    margin-bottom:10px;
+    font-size:26px;
+}
+
+h1{
+    color:#38bdf8;
+    margin-top:50px;
+    margin-bottom:10px;
+    font-size:32px;
+}
+
+/* Paragraphs */
+p{
+    line-height:1.7;
+    font-size:16px;
+    color:#d1d5db;
+    margin-bottom:20px;
+}
+
+/* Feature list */
+ul{
+    padding-left:20px;
+    margin-bottom:20px;
+}
+
+li{
+    margin-bottom:10px;
+    color:#e5e7eb;
+}
+
+/* Card style sections */
+h2 + p,
+h1 + p,
+ul{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Hover effect */
+h2 + p:hover,
+h1 + p:hover,
+ul:hover{
+    transform:translateY(-4px);
+    transition:0.3s;
+}
